@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>datatable</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  
+   
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css">
+
+    <style>
+
+        
+    </style>
+</head>
+  <body>
+    <h2 style="text-align: center;">Datatable</h2>
+    <div class="container">
+        <table class="table" id="mytable">
+
+            <thead>
+                <tr>
+                    <th>sr_no </th>
+                    <th>name</th> 
+                    <th>Fathers Name</th>
+                    <th>Gender</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td>01</td>
+                    <td>Anshul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>Ankit kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td> unApproved</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>alok kumar</td>
+                    <td>suneel kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td>harsh kumar</td>
+                    <td>papa kumar</td>
+                    <td>male</td>
+                    <td>UnApproved</td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td>Anshu kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>06</td>
+                    <td>Anushka kumari</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>07</td>
+                    <td>vinod kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>08</td>
+                    <td>madhu kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>09</td>
+                    <td>vishalk kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>rahul kumar</td>
+                    <td>Umesh kumar</td>
+                    <td>male</td>
+                    <td>Approved</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+  <script src="http://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+  <script>
+    let table = new DataTable('#mytable');
+  </script>
+  
+</body>
+</html>
